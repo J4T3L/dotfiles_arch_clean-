@@ -1,0 +1,15 @@
+2026-01-15 00:22:42.950 [info] Using Cloud Code URL: https://daily-cloudcode-pa.googleapis.com
+2026-01-15 00:22:42.969 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2026-01-15 00:22:42.991 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:40565
+2026-01-15 00:22:42.998 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9102/antigravity
+2026-01-15 00:22:43.310 [info] update#setState idle
+2026-01-15 00:22:45.074 [info] AntigravityAuthMainService initialized
+2026-01-15 00:23:13.332 [info] update#setState checking for updates
+2026-01-15 00:23:13.751 [info] update#setState available for download
+2026-01-15 00:23:31.836 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/superbia/Website/this_idonknow
+2026-01-15 00:23:31.847 [info] [AgentClientServer] Starting server
+2026-01-15 00:23:32.078 [info] [AgentClientServer] Read HTML file, length: 127
+2026-01-15 00:23:32.104 [info] [AgentClientServer] Cascade server started on http://localhost:9090
+2026-01-15 00:23:32.104 [info] [AgentClientServer] Cascade server started on port 9090
+2026-01-15 00:31:44.663 [info] Extension host with pid 9959 exited with code: 0, signal: unknown.
+2026-01-15 00:31:45.746 [error] Extension host with pid 9959 still exists, forcefully killing it...

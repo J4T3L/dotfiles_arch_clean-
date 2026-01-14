@@ -1,0 +1,122 @@
+2026-01-10 23:03:25.376 [info] 2026/01/10 23:03:25 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-10 23:03:25.582 [info] I0110 23:03:25.581685 11510 server.go:1167] Starting language server process with pid 11510
+2026-01-10 23:03:25.582 [info] I0110 23:03:25.582257 11510 server.go:284] Setting GOMAXPROCS to 4
+2026-01-10 23:03:25.591 [info] I0110 23:03:25.591336 11510 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-10 23:03:25.592 [info] I0110 23:03:25.592109 11510 server.go:506] Language server listening on random port at 36315 for HTTPS
+2026-01-10 23:03:25.592 [info] I0110 23:03:25.592167 11510 server.go:513] Language server listening on random port at 46349 for HTTP
+2026-01-10 23:03:26.180 [info] I0110 23:03:26.180244 11510 server.go:484] Created extension server client at port 44281
+2026-01-10 23:03:26.248 [info] W0110 23:03:26.247722 11510 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-10 23:03:26.364 [info] W0110 23:03:26.360455 11510 client.go:135] failed to set auth token
+2026-01-10 23:03:26.367 [info] W0110 23:03:26.364420 11510 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-10 23:03:26.471 [info] (Antigravity) 2026-01-10 23:03:26.460 [INFO]: Language server started
+2026-01-10 23:03:26.507 [info] I0110 23:03:26.506752 11510 server.go:1496] initialized server successfully
+2026-01-10 23:03:26.772 [info] 2026/01/10 23:03:26 http: TLS handshake error from 127.0.0.1:33918: remote error: tls: unknown certificate
+2026-01-10 23:03:26.850 [info] (Antigravity) 2026-01-10 23:03:26.849 [INFO]: LS lspClient started successfully
+2026-01-10 23:03:33.526 [info] E0110 23:03:33.523756 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:05:12.139 [info] E0110 23:05:12.137010 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:05:15.304 [info] (Antigravity) 2026-01-10 23:05:15.303 [INFO]: [Terminal] Command completed: npm run dev exit code 0
+2026-01-10 23:05:42.782 [info] E0110 23:05:42.782190 11510 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2026-01-10 23:05:42.899 [info] I0110 23:05:42.899462 11510 planner_generator.go:273] Requesting planner with 97 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:05:45.056 [info] I0110 23:05:45.055785 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe08d694c3c1d88f6
+2026-01-10 23:05:54.830 [info] (Antigravity) 2026-01-10 23:05:54.830 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:05:54.978 [info] E0110 23:05:54.978024 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:05:56.622 [info] E0110 23:05:56.615700 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:00.751 [info] E0110 23:06:00.750913 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:42.323 [info] E0110 23:06:42.322877 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:46.283 [info] E0110 23:06:46.283251 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:48.437 [info] E0110 23:06:48.437638 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:49.516 [info] E0110 23:06:49.516055 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:51.653 [info] E0110 23:06:51.653620 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:53.624 [info] E0110 23:06:53.624501 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:54.140 [info] E0110 23:06:54.140419 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:54.653 [info] E0110 23:06:54.653683 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:55.553 [info] E0110 23:06:55.552649 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:56.347 [info] E0110 23:06:56.347715 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:58.563 [info] E0110 23:06:58.562495 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:59.061 [info] E0110 23:06:59.060598 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:06:59.082 [info] (Antigravity) 2026-01-10 23:06:59.082 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:07:00.291 [info] E0110 23:07:00.290938 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:00.812 [info] E0110 23:07:00.812291 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:00.876 [info] (Antigravity) 2026-01-10 23:07:00.876 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:07:01.986 [info] E0110 23:07:01.986156 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:05.273 [info] E0110 23:07:05.273220 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:06.484 [info] E0110 23:07:06.484380 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:07.307 [info] E0110 23:07:07.307210 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:09.515 [info] E0110 23:07:09.515517 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:09.565 [info] (Antigravity) 2026-01-10 23:07:09.564 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:07:11.546 [info] E0110 23:07:11.546276 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:11.597 [info] (Antigravity) 2026-01-10 23:07:11.597 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:07:13.073 [info] E0110 23:07:13.072988 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:15.357 [info] E0110 23:07:15.356650 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:16.882 [info] E0110 23:07:16.882196 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:18.004 [info] E0110 23:07:18.004118 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:19.175 [info] E0110 23:07:19.175075 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:19.890 [info] E0110 23:07:19.890295 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:20.467 [info] E0110 23:07:20.465526 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:21.157 [info] E0110 23:07:21.157276 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:22.055 [info] E0110 23:07:22.054867 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:23.110 [info] E0110 23:07:23.109664 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:23.604 [info] E0110 23:07:23.604513 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:24.442 [info] E0110 23:07:24.441712 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:25.256 [info] E0110 23:07:25.255188 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:26.475 [info] E0110 23:07:26.475175 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:27.519 [info] E0110 23:07:27.518765 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:29.333 [info] E0110 23:07:29.333710 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:29.892 [info] E0110 23:07:29.892582 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:31.273 [info] E0110 23:07:31.272042 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:32.032 [info] E0110 23:07:32.031861 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:33.238 [info] E0110 23:07:33.238317 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:34.326 [info] E0110 23:07:34.325584 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:07:35.460 [info] E0110 23:07:35.460069 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:09:02.040 [info] (Antigravity) 2026-01-10 23:09:02.039 [INFO]: [Terminal] Command completed: npm run dev exit code 0
+2026-01-10 23:09:15.611 [info] E0110 23:09:15.611247 11510 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2026-01-10 23:09:15.774 [info] I0110 23:09:15.774211 11510 planner_generator.go:273] Requesting planner with 102 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:09:17.769 [info] I0110 23:09:17.768672 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x462ece8b9373a4fe
+2026-01-10 23:10:07.895 [info] E0110 23:10:07.894318 11510 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2026-01-10 23:10:07.961 [info] E0110 23:10:07.960805 11510 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2026-01-10 23:10:09.081 [info] I0110 23:10:09.081588 11510 planner_generator.go:273] Requesting planner with 104 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:10:11.472 [info] I0110 23:10:11.472527 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x711173f80e00b5ee
+2026-01-10 23:10:15.982 [info] E0110 23:10:15.981713 11510 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2026-01-10 23:10:16.130 [info] I0110 23:10:16.130649 11510 planner_generator.go:273] Requesting planner with 107 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:10:18.744 [info] I0110 23:10:18.744027 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1d4be980990b7246
+2026-01-10 23:10:38.927 [info] E0110 23:10:38.926449 11510 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:10:40.795 [info] I0110 23:10:40.789695 11510 planner_generator.go:273] Requesting planner with 109 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:10:43.115 [info] I0110 23:10:43.114603 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa29ce8c1163ff80
+2026-01-10 23:11:10.360 [info] E0110 23:11:10.359504 11510 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:11:12.556 [info] I0110 23:11:12.556276 11510 planner_generator.go:273] Requesting planner with 111 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:11:14.860 [info] I0110 23:11:14.859693 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x97a9820a12f4f373
+2026-01-10 23:11:40.849 [info] E0110 23:11:40.848592 11510 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:11:43.057 [info] I0110 23:11:43.054712 11510 planner_generator.go:273] Requesting planner with 113 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:11:45.376 [info] I0110 23:11:45.376023 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xaea5dd9fb12792e4
+2026-01-10 23:11:59.636 [info] E0110 23:11:59.619815 11510 log.go:354] error updating context module state for CONTEXT_REFRESH_REASON_IDE_ACTION: one or more errors while updating context items: error adding ccis for source CODE_CONTEXT_SOURCE_LAST_ACTIVE_DOC: file is generated: file content is generated
+2026-01-10 23:12:00.001 [info] E0110 23:11:59.983501 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:12:00.426 [info] E0110 23:12:00.426052 11510 log.go:354] error updating context module state for CONTEXT_REFRESH_REASON_IDE_ACTION: one or more errors while updating context items: error adding ccis for source CODE_CONTEXT_SOURCE_LAST_ACTIVE_DOC: file is generated: file content is generated
+2026-01-10 23:12:32.177 [info] E0110 23:12:32.177421 11510 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2026-01-10 23:12:32.186 [info] E0110 23:12:32.185121 11510 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:12:33.661 [info] E0110 23:12:33.660888 11510 log.go:362] error executing cascade step: CORTEX_STEP_TYPE_CODE_ACTION: Could not successfully apply any edits. Please review the file and try smaller edits that you are more confident about.: chunk 0: target content not found in file
+2026-01-10 23:12:33.755 [info] I0110 23:12:33.754094 11510 planner_generator.go:273] Requesting planner with 116 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:12:36.375 [info] I0110 23:12:36.375009 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x53d7104d896d2b38
+2026-01-10 23:12:38.848 [info] I0110 23:12:38.848466 11510 planner_generator.go:273] Requesting planner with 118 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:12:41.335 [info] I0110 23:12:41.334847 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7070c94f3d57b238
+2026-01-10 23:12:42.799 [info] I0110 23:12:42.796412 11510 planner_generator.go:273] Requesting planner with 120 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:12:45.077 [info] I0110 23:12:45.076591 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x927fda0d9e93349f
+2026-01-10 23:13:30.653 [info] E0110 23:13:30.652351 11510 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2026-01-10 23:13:32.937 [info] I0110 23:13:32.936778 11510 planner_generator.go:273] Requesting planner with 122 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:13:35.503 [info] I0110 23:13:35.503062 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x28e4def99e08ee84
+2026-01-10 23:13:35.503 [info] I0110 23:13:35.503439 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd7a38e41ba1a511d
+2026-01-10 23:13:35.586 [info] I0110 23:13:35.586671 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4d70e115aa9c3b05
+2026-01-10 23:13:35.676 [info] I0110 23:13:35.675867 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xaa1af9bed543be83
+2026-01-10 23:14:06.692 [info] E0110 23:14:06.692169 11510 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2026-01-10 23:14:08.124 [info] E0110 23:14:08.124373 11510 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:14:08.985 [info] E0110 23:14:08.985322 11510 log.go:362] error executing cascade step: CORTEX_STEP_TYPE_CODE_ACTION: Could not successfully apply any edits. Please review the file and try smaller edits that you are more confident about.: chunk 0: target content not found in file
+2026-01-10 23:14:12.131 [info] I0110 23:14:12.123856 11510 planner_generator.go:273] Requesting planner with 126 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:14:14.680 [info] I0110 23:14:14.679811 11510 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x89fa14f15efee48b
+2026-01-10 23:14:21.845 [info] E0110 23:14:21.844995 11510 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser Message PathsToReview ShouldAutoProceed]
+2026-01-10 23:14:33.777 [info] (Antigravity) 2026-01-10 23:14:33.777 [INFO]: [Terminal] Command completed: npm run dev exit code 0
+2026-01-10 23:18:39.470 [info] (Antigravity) 2026-01-10 23:18:39.467 [INFO]: [Terminal] Command completed: npm run dev exit code 0
+2026-01-10 23:18:53.363 [info] E0110 23:18:53.363460 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:18:53.467 [info] (Antigravity) 2026-01-10 23:18:53.467 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:18:54.130 [info] E0110 23:18:54.129596 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:18:55.881 [info] E0110 23:18:55.880937 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:21:18.177 [info] E0110 23:21:18.176724 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:21:45.315 [info] E0110 23:21:45.314253 11510 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500

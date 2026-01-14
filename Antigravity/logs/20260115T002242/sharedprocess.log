@@ -1,0 +1,7 @@
+2026-01-15 00:22:55.039 [info] Deleted marked for removal extension from disk devsense.composer-php-vscode /home/superbia/.antigravity/extensions/devsense.composer-php-vscode-1.64.18270-universal
+2026-01-15 00:22:55.041 [info] Deleted marked for removal extension from disk devsense.profiler-php-vscode /home/superbia/.antigravity/extensions/devsense.profiler-php-vscode-1.64.18270-universal
+2026-01-15 00:22:55.043 [info] Deleted marked for removal extension from disk devsense.phptools-vscode /home/superbia/.antigravity/extensions/devsense.phptools-vscode-1.64.18270-linux-x64
+2026-01-15 00:23:24.600 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.
+2026-01-15 00:23:41.574 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.
+2026-01-15 00:29:18.910 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.
+2026-01-15 00:29:22.429 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.

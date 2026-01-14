@@ -1,0 +1,44 @@
+2026-01-15 00:01:27.370 [info] Getting Manifest... devsense.composer-php-vscode
+2026-01-15 00:01:27.382 [info] Getting Manifest... devsense.phptools-vscode
+2026-01-15 00:01:27.390 [info] Getting Manifest... devsense.profiler-php-vscode
+2026-01-15 00:01:28.680 [info] Installing extension: devsense.composer-php-vscode {"productVersion":{"version":"1.104.0","date":"2025-12-19T21:03:14.401Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json","path":"/home/superbia/.antigravity/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-15 00:01:28.701 [info] Installing extension: devsense.profiler-php-vscode {"productVersion":{"version":"1.104.0","date":"2025-12-19T21:03:14.401Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json","path":"/home/superbia/.antigravity/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-15 00:01:28.750 [info] Installing extension: devsense.phptools-vscode {"productVersion":{"version":"1.104.0","date":"2025-12-19T21:03:14.401Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json","path":"/home/superbia/.antigravity/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-15 00:01:34.182 [info] Extracted extension to file:///home/superbia/.antigravity/extensions/devsense.composer-php-vscode-1.65.18327-universal: devsense.composer-php-vscode
+2026-01-15 00:01:34.233 [info] Renamed to /home/superbia/.antigravity/extensions/devsense.composer-php-vscode-1.65.18327-universal
+2026-01-15 00:01:34.376 [info] Extracted extension to file:///home/superbia/.antigravity/extensions/devsense.profiler-php-vscode-1.65.18327-universal: devsense.profiler-php-vscode
+2026-01-15 00:01:35.044 [info] Marked extension as removed devsense.composer-php-vscode-1.64.18270-universal
+2026-01-15 00:01:35.065 [info] Extension installed successfully: devsense.composer-php-vscode vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json
+2026-01-15 00:01:35.066 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ea.value (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62540)
+    at D.C (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2373)
+    at D (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2443)
+    at D.fire (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2660)
+    at Nu.L (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:10718)
+    at async Nu.installGalleryExtensions (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:2499)
+    at async Nu.installFromGallery (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:1748)
+2026-01-15 00:01:35.103 [info] Renamed to /home/superbia/.antigravity/extensions/devsense.profiler-php-vscode-1.65.18327-universal
+2026-01-15 00:01:35.240 [info] Marked extension as removed devsense.profiler-php-vscode-1.64.18270-universal
+2026-01-15 00:01:35.266 [info] Extension installed successfully: devsense.profiler-php-vscode vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json
+2026-01-15 00:01:35.266 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ea.value (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62540)
+    at D.C (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2373)
+    at D (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2443)
+    at D.fire (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2660)
+    at Nu.L (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:10718)
+    at async Nu.installGalleryExtensions (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:2499)
+    at async Nu.installFromGallery (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:1748)
+2026-01-15 00:01:37.814 [info] Extracted extension to file:///home/superbia/.antigravity/extensions/devsense.phptools-vscode-1.65.18327-linux-x64: devsense.phptools-vscode
+2026-01-15 00:01:37.864 [info] Renamed to /home/superbia/.antigravity/extensions/devsense.phptools-vscode-1.65.18327-linux-x64
+2026-01-15 00:01:38.044 [info] Marked extension as removed devsense.phptools-vscode-1.64.18270-linux-x64
+2026-01-15 00:01:38.085 [info] Extension installed successfully: devsense.phptools-vscode vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json
+2026-01-15 00:01:38.087 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ea.value (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62540)
+    at D.C (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2373)
+    at D (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2443)
+    at D.fire (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2660)
+    at Nu.L (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:10718)
+    at async Nu.installGalleryExtensions (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:2499)
+    at async Nu.installFromGallery (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:1748)
+2026-01-15 00:02:06.762 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.
+2026-01-15 00:02:39.302 [error] [/home/superbia/.antigravity/extensions/ms-python.vscode-python-envs-1.10.0-universal]: Extension is not compatible with Code 1.104.0. Extension requires: ^1.104.0-20250815.

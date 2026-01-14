@@ -1,0 +1,11 @@
+2026-01-12 23:55:00.466 [info] Launching browser...
+2026-01-12 23:55:00.670 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2026-01-12 23:55:00.670 [info] Launching browser with command: "/usr/bin/google-chrome-stable" --remote-debugging-port=9222 --user-data-dir=/home/superbia/.gemini/antigravity-browser-profile --disable-fre --no-default-browser-check --no-first-run --auto-accept-browser-signin-for-tests --ash-no-nudges --disable-features=OfferMigrationToDiceUsers,OptGuideOnDeviceModel
+2026-01-12 23:55:00.670 [info] Starting SSH reverse proxy...
+2026-01-12 23:55:00.670 [info] Not in remote SSH session. Skipping reverse proxy initialization.
+2026-01-12 23:55:00.670 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2026-01-12 23:55:01.180 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2026-01-12 23:55:01.715 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2026-01-12 23:55:02.231 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2026-01-12 23:55:02.858 [info] Chrome with CDP is already running on port 9222.
+2026-01-12 23:55:02.920 [info] Browser ready on port 9222 after 2632ms

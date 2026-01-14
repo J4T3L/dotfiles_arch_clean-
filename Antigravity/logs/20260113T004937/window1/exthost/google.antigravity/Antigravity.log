@@ -1,0 +1,17 @@
+2026-01-13 00:49:44.569 [info] 2026/01/13 00:49:44 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-13 00:49:44.775 [info] I0113 00:49:44.775484  1606 server.go:1167] Starting language server process with pid 1606
+2026-01-13 00:49:44.776 [info] I0113 00:49:44.775931  1606 server.go:284] Setting GOMAXPROCS to 4
+2026-01-13 00:49:44.782 [info] I0113 00:49:44.781582  1606 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-13 00:49:44.783 [info] I0113 00:49:44.782059  1606 server.go:506] Language server listening on random port at 41461 for HTTPS
+2026-01-13 00:49:44.783 [info] I0113 00:49:44.782098  1606 server.go:513] Language server listening on random port at 43775 for HTTP
+2026-01-13 00:49:45.178 [info] I0113 00:49:45.178231  1606 server.go:484] Created extension server client at port 46159
+2026-01-13 00:49:45.215 [info] W0113 00:49:45.214182  1606 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-13 00:49:45.281 [info] W0113 00:49:45.280332  1606 client.go:135] failed to set auth token
+2026-01-13 00:49:45.281 [info] W0113 00:49:45.281281  1606 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-13 00:49:45.308 [info] (Antigravity) 2026-01-13 00:49:45.306 [INFO]: Language server started
+2026-01-13 00:49:45.322 [info] I0113 00:49:45.320887  1606 server.go:1496] initialized server successfully
+2026-01-13 00:49:45.566 [info] (Antigravity) 2026-01-13 00:49:45.565 [INFO]: LS lspClient started successfully
+2026-01-13 00:49:46.788 [info] E0113 00:49:46.785046  1606 log.go:362] Failed to set trajectory start index for sync refresh: could not convert a single message before hitting truncation
+2026-01-13 00:49:46.792 [info] E0113 00:49:46.791771  1606 log.go:362] Failed to set trajectory start index for async refresh: could not convert a single message before hitting truncation
+2026-01-13 00:49:47.873 [info] E0113 00:49:47.872401  1606 log.go:362] Failed to set trajectory start index for sync refresh: could not convert a single message before hitting truncation
+2026-01-13 00:49:47.919 [info] E0113 00:49:47.916921  1606 log.go:362] Failed to set trajectory start index for async refresh: could not convert a single message before hitting truncation

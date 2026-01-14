@@ -1,0 +1,48 @@
+2026-01-15 00:01:27.811 [info] 2026/01/15 00:01:27 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-15 00:01:28.676 [info] I0115 00:01:28.305014  1637 server.go:1167] Starting language server process with pid 1637
+2026-01-15 00:01:28.676 [info] I0115 00:01:28.305749  1637 server.go:284] Setting GOMAXPROCS to 4
+2026-01-15 00:01:28.676 [info] I0115 00:01:28.319722  1637 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-15 00:01:28.676 [info] I0115 00:01:28.321008  1637 server.go:506] Language server listening on random port at 45591 for HTTPS
+2026-01-15 00:01:28.676 [info] I0115 00:01:28.321168  1637 server.go:513] Language server listening on random port at 43707 for HTTP
+2026-01-15 00:01:29.456 [info] I0115 00:01:29.371460  1637 server.go:484] Created extension server client at port 46541
+2026-01-15 00:01:29.512 [info] W0115 00:01:29.510309  1637 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-15 00:01:29.680 [info] W0115 00:01:29.669437  1637 client.go:135] failed to set auth token
+2026-01-15 00:01:29.898 [info] (Antigravity) 2026-01-15 00:01:29.892 [INFO]: Language server started
+2026-01-15 00:01:29.960 [info] W0115 00:01:29.692648  1637 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-15 00:01:29.960 [info] I0115 00:01:29.947053  1637 server.go:1496] initialized server successfully
+2026-01-15 00:01:33.184 [info] E0115 00:01:32.050898  1637 log.go:354] deadline_exceeded: context deadline exceeded
+2026-01-15 00:01:33.373 [info] (Antigravity) 2026-01-15 00:01:33.373 [INFO]: LS lspClient started successfully
+2026-01-15 00:01:34.523 [info] E0115 00:01:34.417266  1637 client.go:155] Failed to push update for topic trajectorySummaries, key 3b436529-38c0-4233-9dd4-2f7578f08cbd: internal: Failed to push state sync update: Canceled.
+2026-01-15 00:02:05.435 [info] 2026/01/15 00:02:05 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-15 00:02:06.076 [info] I0115 00:02:05.927262  1923 server.go:1167] Starting language server process with pid 1923
+2026-01-15 00:02:06.089 [info] I0115 00:02:05.927423  1923 server.go:284] Setting GOMAXPROCS to 4
+2026-01-15 00:02:06.089 [info] I0115 00:02:05.956273  1923 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-15 00:02:06.089 [info] I0115 00:02:05.957734  1923 server.go:506] Language server listening on random port at 40317 for HTTPS
+2026-01-15 00:02:06.089 [info] I0115 00:02:05.957880  1923 server.go:513] Language server listening on random port at 35037 for HTTP
+2026-01-15 00:02:08.198 [info] I0115 00:02:08.162537  1923 server.go:484] Created extension server client at port 34933
+2026-01-15 00:02:08.234 [info] W0115 00:02:08.226103  1923 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-15 00:02:08.454 [info] W0115 00:02:08.445325  1923 client.go:135] failed to set auth token
+2026-01-15 00:02:08.454 [info] W0115 00:02:08.449631  1923 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-15 00:02:08.538 [info] (Antigravity) 2026-01-15 00:02:08.532 [INFO]: Language server started
+2026-01-15 00:02:08.598 [info] I0115 00:02:08.588303  1923 server.go:1496] initialized server successfully
+2026-01-15 00:02:12.779 [info] 2026/01/15 00:02:11 http: TLS handshake error from 127.0.0.1:54726: EOF
+2026-01-15 00:02:12.984 [info] (Antigravity) 2026-01-15 00:02:12.983 [INFO]: LS lspClient started successfully
+2026-01-15 00:03:04.368 [info] E0115 00:03:04.367204  1923 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2026-01-15 00:03:04.742 [info] I0115 00:03:04.739831  1923 planner_generator.go:273] Requesting planner with 7 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-15 00:03:07.792 [info] I0115 00:03:07.791410  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x299d2864a865b769
+2026-01-15 00:03:16.786 [info] I0115 00:03:16.772103  1923 planner_generator.go:273] Requesting planner with 10 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-15 00:03:18.694 [info] I0115 00:03:18.693871  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf8f068c910e4b884
+2026-01-15 00:03:18.894 [info] I0115 00:03:18.893692  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x59039712c209ca10
+2026-01-15 00:03:22.116 [info] I0115 00:03:22.061091  1923 planner_generator.go:273] Requesting planner with 13 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-15 00:03:24.940 [info] I0115 00:03:24.939846  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x60cc1a8acc8793f0
+2026-01-15 00:03:38.220 [info] E0115 00:03:38.217074  1923 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-15 00:03:39.591 [info] E0115 00:03:39.590463  1923 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-15 00:03:42.496 [info] I0115 00:03:42.492605  1923 planner_generator.go:273] Requesting planner with 15 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-15 00:03:44.617 [info] I0115 00:03:44.611140  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1c422aa8890d4951
+2026-01-15 00:03:54.670 [info] E0115 00:03:54.656382  1923 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-15 00:03:57.039 [info] I0115 00:03:56.977594  1923 planner_generator.go:273] Requesting planner with 17 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-15 00:03:59.578 [info] I0115 00:03:59.577108  1923 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa589cff594d4f317
+2026-01-15 00:04:02.496 [info] E0115 00:04:02.446400  1923 log.go:354] deadline_exceeded: context deadline exceeded
+2026-01-15 00:04:11.354 [info] E0115 00:04:11.353438  1923 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-15 00:07:17.416 [info] E0115 00:07:17.410553  1923 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-15 00:07:17.662 [info] (Antigravity) 2026-01-15 00:07:17.662 [INFO]: [SupercompleteProvider] No supercomplete response

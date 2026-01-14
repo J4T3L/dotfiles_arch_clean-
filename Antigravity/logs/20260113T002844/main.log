@@ -1,0 +1,16 @@
+2026-01-13 00:28:44.441 [info] Using Cloud Code URL: https://daily-cloudcode-pa.googleapis.com
+2026-01-13 00:28:44.441 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2026-01-13 00:28:44.441 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:44211
+2026-01-13 00:28:44.441 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2026-01-13 00:28:44.569 [info] update#setState idle
+2026-01-13 00:28:45.744 [info] AntigravityAuthMainService initialized
+2026-01-13 00:29:11.737 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/superbia/Website/object-detector
+2026-01-13 00:29:11.738 [info] [AgentClientServer] Starting server
+2026-01-13 00:29:11.755 [info] [AgentClientServer] Read HTML file, length: 127
+2026-01-13 00:29:11.758 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2026-01-13 00:29:11.758 [info] [AgentClientServer] Cascade server started on port 9092
+2026-01-13 00:29:14.571 [info] update#setState checking for updates
+2026-01-13 00:29:14.925 [info] update#setState idle
+2026-01-13 00:33:50.799 [info] Extension host with pid 1669 exited with code: 0, signal: unknown.
+2026-01-13 00:33:51.802 [error] Extension host with pid 1669 still exists, forcefully killing it...
+2026-01-13 00:33:53.080 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 1684]: crashed with code 9 and reason 'killed'

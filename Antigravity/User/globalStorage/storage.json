@@ -1,0 +1,115 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "6e87ea87a8a834af7fe2f045f0f7d6cdd1c037a5e4fdb91b2b242a023d4f4442",
+    "telemetry.devDeviceId": "b08cce3f-5204-48f2-89dc-9ebf9bae6eb9",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/superbia/Website/this_idonknow"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/superbia/my": "__default__profile__",
+            "file:///home/superbia/Downloads/vurn": "__default__profile__",
+            "file:///home/superbia/Downloads/vurn/fix": "__default__profile__",
+            "file:///home/superbia/tools/SheerID-Verification-Tool": "__default__profile__",
+            "file:///home/superbia/Website/this_idonknow": "__default__profile__",
+            "file:///home/superbia/Website/object-detector": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "unifiedStateSync.hasTrajectorySummariesMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasPlanningModeMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasArtifactReviewPolicyMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasTerminalAutoExecutionPolicyMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasTerminalAllowedCommandsMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasTerminalDeniedCommandsMigrated": true,
+    "antigravityUnifiedStateSync.agentPreferences.hasAgentFileAccessMigration": true,
+    "antigravityUnifiedStateSync.editorPreferences.hasShowSelectionPopupMigrated": true,
+    "antigravityUnifiedStateSync.editorPreferences.hasDemoModeEnabledMigrated": true,
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 42,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "antigravityUnifiedStateSync.tabPreferences.hasMigrated": true,
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/superbia/Website/this_idonknow",
+            "backupPath": "/home/superbia/.config/Antigravity/Backups/cc29c33a1aa01f199115b80e443bcfda",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1366,
+                "height": 768
+            }
+        },
+        "openedWindows": []
+    },
+    "antigravityUnifiedStateSync.browserPreferences.hasBrowserAllowlistMigrated": true,
+    "antigravityUnifiedStateSync.browserPreferences.hasBrowserLaunchPreferencesMigrated": true,
+    "antigravityUnifiedStateSync.browserPreferences.hasAddedLocalhostToAllowlist": true,
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "eefd0b89dca19c779468dae8aae8ea53": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "91449a4a93c8605c780e93d0e3742bee": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "090c5a9d0777b7b95657275a648a53da": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "0f24a18929976f090c8a1bc1a32838fe": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "a3fa8dc7bf56693fc39bfd5988694998": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "c6023e53776aa716dde4f11c1a76acb2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

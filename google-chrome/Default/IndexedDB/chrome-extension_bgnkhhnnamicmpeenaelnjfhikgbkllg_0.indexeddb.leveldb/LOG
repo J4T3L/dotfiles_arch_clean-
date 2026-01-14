@@ -1,0 +1,18 @@
+2026/01/10-23:19:05.214 333c Reusing MANIFEST /home/superbia/.config/google-chrome/Default/IndexedDB/chrome-extension_bgnkhhnnamicmpeenaelnjfhikgbkllg_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/10-23:19:05.216 333c Recovering log #245
+2026/01/10-23:19:05.217 333c Reusing old log /home/superbia/.config/google-chrome/Default/IndexedDB/chrome-extension_bgnkhhnnamicmpeenaelnjfhikgbkllg_0.indexeddb.leveldb/000245.log 
+2026/01/10-23:19:05.217 333c Delete type=2 #241
+2026/01/10-23:19:05.218 333c Delete type=2 #242
+2026/01/10-23:19:05.218 333c Delete type=2 #243
+2026/01/10-23:19:05.342 333a Level-0 table #252: started
+2026/01/10-23:19:05.344 333a Level-0 table #252: 623 bytes OK
+2026/01/10-23:19:05.345 333a Delete type=0 #245
+2026/01/10-23:19:05.345 333a Manual compaction at level-0 from '\x00#\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00$\x00\x00\x00' @ 0 : 0; will stop at '\x00#\x00\x00\x05' @ 37974 : 1
+2026/01/10-23:19:05.345 333a Compacting 1@0 + 3@1 files
+2026/01/10-23:19:05.450 333a Generated table #253@0: 5436 keys, 2113942 bytes
+2026/01/10-23:19:05.472 333a Generated table #254@0: 579 keys, 2130879 bytes
+2026/01/10-23:19:05.506 333a Generated table #255@0: 811 keys, 2062014 bytes
+2026/01/10-23:19:05.506 333a Compacted 1@0 + 3@1 files => 6306835 bytes
+2026/01/10-23:19:05.508 333a compacted to: files[ 0 3 1 0 0 0 0 ]
+2026/01/10-23:19:05.508 333a Delete type=2 #252
+2026/01/10-23:19:05.508 333a Manual compaction at level-0 from '\x00#\x00\x00\x05' @ 37974 : 1 .. '\x00$\x00\x00\x00' @ 0 : 0; will stop at (end)

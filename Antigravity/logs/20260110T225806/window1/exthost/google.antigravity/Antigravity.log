@@ -1,0 +1,42 @@
+2026-01-10 22:58:15.470 [info] 2026/01/10 22:58:15 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-10 22:58:15.806 [info] I0110 22:58:15.805474 10080 server.go:1167] Starting language server process with pid 10080
+2026-01-10 22:58:15.809 [info] I0110 22:58:15.805928 10080 server.go:284] Setting GOMAXPROCS to 4
+2026-01-10 22:58:15.819 [info] I0110 22:58:15.819085 10080 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-10 22:58:15.826 [info] I0110 22:58:15.824001 10080 server.go:506] Language server listening on random port at 39225 for HTTPS
+2026-01-10 22:58:15.826 [info] I0110 22:58:15.824062 10080 server.go:513] Language server listening on random port at 45919 for HTTP
+2026-01-10 22:58:16.358 [info] I0110 22:58:16.357792 10080 server.go:484] Created extension server client at port 36507
+2026-01-10 22:58:16.516 [info] W0110 22:58:16.515709 10080 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-10 22:58:16.693 [info] W0110 22:58:16.691193 10080 client.go:135] failed to set auth token
+2026-01-10 22:58:16.693 [info] W0110 22:58:16.691833 10080 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-10 22:58:16.808 [info] (Antigravity) 2026-01-10 22:58:16.798 [INFO]: Language server started
+2026-01-10 22:58:16.831 [info] I0110 22:58:16.830837 10080 server.go:1496] initialized server successfully
+2026-01-10 22:58:17.730 [info] (Antigravity) 2026-01-10 22:58:17.730 [INFO]: LS lspClient started successfully
+2026-01-10 22:58:17.734 [info] 2026/01/10 22:58:17 http: TLS handshake error from 127.0.0.1:38692: EOF
+2026-01-10 22:58:41.970 [info] E0110 22:58:41.969630 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:58:50.979 [info] (Antigravity) 2026-01-10 22:58:50.979 [INFO]: [Terminal] Command completed: n exit code 127
+2026-01-10 22:58:53.798 [info] (Antigravity) 2026-01-10 22:58:53.797 [INFO]: [Terminal] Command completed: clear exit code 0
+2026-01-10 22:59:00.202 [info] E0110 22:59:00.201959 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:04.240 [info] E0110 22:59:04.240108 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:06.919 [info] E0110 22:59:06.919395 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:07.456 [info] E0110 22:59:07.455789 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:09.288 [info] E0110 22:59:09.288575 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:09.818 [info] E0110 22:59:09.817534 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:58.476 [info] E0110 22:59:58.474980 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 22:59:58.977 [info] E0110 22:59:58.977581 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:00:39.856 [info] E0110 23:00:39.856649 10080 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2026-01-10 23:00:40.037 [info] I0110 23:00:40.037715 10080 planner_generator.go:273] Requesting planner with 92 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:00:43.556 [info] I0110 23:00:43.556294 10080 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x84196700c9523571
+2026-01-10 23:00:46.222 [info] (Antigravity) 2026-01-10 23:00:46.221 [INFO]: [Terminal] Command completed: npm run dev exit code 0
+2026-01-10 23:01:00.828 [info] E0110 23:01:00.827795 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:01.558 [info] E0110 23:01:01.558009 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:25.607 [info] E0110 23:01:25.606941 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:26.184 [info] E0110 23:01:26.184445 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:26.265 [info] E0110 23:01:26.264933 10080 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2026-01-10 23:01:26.541 [info] (Antigravity) 2026-01-10 23:01:26.541 [INFO]: [SupercompleteProvider] No supercomplete response
+2026-01-10 23:01:26.685 [info] E0110 23:01:26.684199 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:28.378 [info] E0110 23:01:28.375386 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2026-01-10 23:01:28.452 [info] I0110 23:01:28.452459 10080 planner_generator.go:273] Requesting planner with 93 chat messages at model retry attempt 1 and API retry attempt 1
+2026-01-10 23:01:33.971 [info] E0110 23:01:33.971153 10080 log.go:362] request failed: &{429 Too Many Requests 429 HTTP/1.1 1 1 map[Alt-Svc:[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000] Content-Length:[440] Content-Type:[text/event-stream] Date:[Sat, 10 Jan 2026 16:01:28 GMT] Server:[ESF] Server-Timing:[gfet4t7; dur=402] Vary:[Origin X-Origin Referer] X-Cloudaicompanion-Trace-Id:[b029cc6a59a39f9] X-Content-Type-Options:[nosniff] X-Frame-Options:[SAMEORIGIN] X-Xss-Protection:[0]] 0x27499d8ac140 440 [] false false map[] 0x27499e9dd2c0 0x27499d40d380}: request failed: &{429 Too Many Requests 429 HTTP/1.1 1 1 map[Alt-Svc:[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000] Content-Length:[440] Content-Type:[text/event-stream] Date:[Sat, 10 Jan 2026 16:01:28 GMT] Server:[ESF] Server-Timing:[gfet4t7; dur=402] Vary:[Origin X-Origin Referer] X-Cloudaicompanion-Trace-Id:[b029cc6a59a39f9] X-Content-Type-Options:[nosniff] X-Frame-Options:[SAMEORIGIN] X-Xss-Protection:[0]] 0x27499d8ac140 440 [] false false map[] 0x27499e9dd2c0 0x27499d40d380}
+2026-01-10 23:01:34.005 [info] I0110 23:01:34.004287 10080 planner_generator.go:273] Requesting planner with 94 chat messages at model retry attempt 1 and API retry attempt 2
+2026-01-10 23:01:36.599 [info] I0110 23:01:36.598863 10080 http_helpers.go:129] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe21c86862a36fa5c
+2026-01-10 23:01:56.903 [info] E0110 23:01:56.903021 10080 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500

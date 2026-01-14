@@ -1,0 +1,14 @@
+2026-01-13 03:11:01.459 [info] 2026/01/13 03:11:01 maxprocs: Leaving GOMAXPROCS=4: CPU quota undefined
+2026-01-13 03:11:01.701 [info] I0113 03:11:01.701040  7217 server.go:1167] Starting language server process with pid 7217
+2026-01-13 03:11:01.701 [info] I0113 03:11:01.701738  7217 server.go:284] Setting GOMAXPROCS to 4
+2026-01-13 03:11:01.714 [info] I0113 03:11:01.711300  7217 server.go:491] Language server will attempt to listen on host 127.0.0.1
+2026-01-13 03:11:01.714 [info] I0113 03:11:01.712087  7217 server.go:506] Language server listening on random port at 34783 for HTTPS
+2026-01-13 03:11:01.714 [info] I0113 03:11:01.712216  7217 server.go:513] Language server listening on random port at 42621 for HTTP
+2026-01-13 03:11:02.416 [info] I0113 03:11:02.229061  7217 server.go:484] Created extension server client at port 46349
+2026-01-13 03:11:02.416 [info] W0113 03:11:02.280452  7217 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-13 03:11:02.416 [info] W0113 03:11:02.397628  7217 client.go:135] failed to set auth token
+2026-01-13 03:11:02.416 [info] W0113 03:11:02.399390  7217 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2026-01-13 03:11:02.518 [info] (Antigravity) 2026-01-13 03:11:02.515 [INFO]: Language server started
+2026-01-13 03:11:02.540 [info] I0113 03:11:02.538300  7217 server.go:1496] initialized server successfully
+2026-01-13 03:11:02.952 [info] 2026/01/13 03:11:02 http: TLS handshake error from 127.0.0.1:59622: EOF
+2026-01-13 03:11:03.007 [info] (Antigravity) 2026-01-13 03:11:03.006 [INFO]: LS lspClient started successfully

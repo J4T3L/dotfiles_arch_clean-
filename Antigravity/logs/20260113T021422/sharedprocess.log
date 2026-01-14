@@ -1,0 +1,15 @@
+2026-01-13 02:14:46.302 [info] Getting Manifest... meta.pyrefly
+2026-01-13 02:14:47.378 [info] Installing extension: meta.pyrefly {"productVersion":{"version":"1.104.0","date":"2025-12-19T21:03:14.401Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json","path":"/home/superbia/.antigravity/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-13 02:14:48.476 [info] Getting Manifest... ms-python.python
+2026-01-13 02:15:19.954 [info] Extracted extension to file:///home/superbia/.antigravity/extensions/meta.pyrefly-0.48.0-linux-x64: meta.pyrefly
+2026-01-13 02:15:19.993 [info] Renamed to /home/superbia/.antigravity/extensions/meta.pyrefly-0.48.0-linux-x64
+2026-01-13 02:15:20.377 [info] Marked extension as removed meta.pyrefly-0.47.0-linux-x64
+2026-01-13 02:15:20.729 [info] Extension installed successfully: meta.pyrefly vscode-userdata:/home/superbia/.antigravity/extensions/extensions.json
+2026-01-13 02:15:20.732 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ea.value (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62540)
+    at D.C (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2373)
+    at D (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2443)
+    at D.fire (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2660)
+    at Nu.L (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:10718)
+    at async Nu.installGalleryExtensions (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:2499)
+    at async Nu.installFromGallery (file:///opt/Antigravity/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:1748)

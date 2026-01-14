@@ -1,0 +1,82 @@
+2026-01-15 00:01:27.018 [info] [main] Log level: Info
+2026-01-15 00:01:27.018 [info] [main] Validating found git in: "git"
+2026-01-15 00:01:27.018 [info] [main] Using git "2.52.0" from "git"
+2026-01-15 00:01:27.018 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-15 00:01:27.018 [info] > git rev-parse --show-toplevel [22ms]
+2026-01-15 00:01:27.018 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.018 [info] > git rev-parse --show-toplevel [14ms]
+2026-01-15 00:01:27.018 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.018 [info] > git rev-parse --show-toplevel [19ms]
+2026-01-15 00:01:27.018 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.018 [info] > git rev-parse --show-toplevel [2639ms]
+2026-01-15 00:01:27.018 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.018 [info] > git rev-parse --show-toplevel [147ms]
+2026-01-15 00:01:27.018 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.018 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-15 00:01:27.063 [info] > git rev-parse --show-toplevel [32ms]
+2026-01-15 00:01:27.063 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.110 [info] > git rev-parse --show-toplevel [19ms]
+2026-01-15 00:01:27.110 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.134 [info] > git rev-parse --show-toplevel [8ms]
+2026-01-15 00:01:27.134 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:01:27.464 [info] > git rev-parse --show-toplevel [8ms]
+2026-01-15 00:01:27.464 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-15 00:02:03.101 [info] [main] Log level: Info
+2026-01-15 00:02:03.103 [info] [main] Validating found git in: "git"
+2026-01-15 00:02:03.103 [info] [main] Using git "2.52.0" from "git"
+2026-01-15 00:02:03.103 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-15 00:02:03.103 [info] > git rev-parse --show-toplevel [5373ms]
+2026-01-15 00:02:03.116 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [1293ms]
+2026-01-15 00:02:03.418 [info] [Model][openRepository] Opened repository (path): /home/superbia/Website/this_idonknow
+2026-01-15 00:02:03.418 [info] [Model][openRepository] Opened repository (real path): /home/superbia/Website/this_idonknow
+2026-01-15 00:02:03.418 [info] [Model][openRepository] Opened repository (kind): repository
+2026-01-15 00:02:04.824 [info] > git rev-parse --show-toplevel [668ms]
+2026-01-15 00:02:04.831 [info] > git config --get commit.template [749ms]
+2026-01-15 00:02:05.449 [info] > git check-ignore -v -z --stdin [140ms]
+2026-01-15 00:02:05.512 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [357ms]
+2026-01-15 00:02:05.531 [info] > git rev-parse --show-toplevel [520ms]
+2026-01-15 00:02:05.815 [info] > git rev-parse --show-toplevel [107ms]
+2026-01-15 00:02:06.118 [info] > git rev-parse --show-toplevel [211ms]
+2026-01-15 00:02:06.119 [info] > git status -z -uall [147ms]
+2026-01-15 00:02:06.120 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [84ms]
+2026-01-15 00:02:06.489 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [179ms]
+2026-01-15 00:02:06.566 [info] > git config --get --local branch.main.vscode-merge-base [21ms]
+2026-01-15 00:02:06.627 [info] > git config --get commit.template [137ms]
+2026-01-15 00:02:06.627 [info] > git rev-parse --show-toplevel [226ms]
+2026-01-15 00:02:06.725 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [100ms]
+2026-01-15 00:02:06.926 [info] > git rev-parse --show-toplevel [202ms]
+2026-01-15 00:02:07.490 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [573ms]
+2026-01-15 00:02:07.490 [info] > git merge-base refs/heads/main refs/remotes/origin/main [669ms]
+2026-01-15 00:02:07.735 [info] > git diff --name-status -z --diff-filter=ADMR 7076ed615949a413a95f89f23a00f86f57ea0af4...refs/remotes/origin/main [205ms]
+2026-01-15 00:02:07.739 [info] > git rev-parse --show-toplevel [256ms]
+2026-01-15 00:02:07.750 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-15 00:02:07.847 [info] > git show --textconv :app/profile/page.tsx [65ms]
+2026-01-15 00:02:07.919 [info] > git ls-files --stage -- app/profile/page.tsx [79ms]
+2026-01-15 00:02:08.201 [info] > git status -z -uall [204ms]
+2026-01-15 00:02:08.203 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [159ms]
+2026-01-15 00:02:08.227 [info] > git cat-file -s d3f03819049433fb5d34f3b51ac7d342c35e474d [276ms]
+2026-01-15 00:02:11.805 [info] > git blame --root --incremental 72e7fd0e08dcbad3951ac856675896b62980ceae -- app/profile/page.tsx [620ms]
+2026-01-15 00:03:36.700 [info] > git check-ignore -v -z --stdin [183ms]
+2026-01-15 00:03:38.628 [info] > git check-ignore -v -z --stdin [242ms]
+2026-01-15 00:03:38.634 [info] > git check-ignore -v -z --stdin [159ms]
+2026-01-15 00:03:39.228 [info] > git show --textconv :app/components/Footer.tsx [113ms]
+2026-01-15 00:03:39.237 [info] > git ls-files --stage -- app/components/Footer.tsx [39ms]
+2026-01-15 00:03:39.267 [info] > git cat-file -s 2731aba9f4b8031e5873f5378262d7f7c9e6cd4b [7ms]
+2026-01-15 00:03:40.911 [info] > git blame --root --incremental 72e7fd0e08dcbad3951ac856675896b62980ceae -- app/components/Footer.tsx [59ms]
+2026-01-15 00:03:43.237 [info] > git config --get commit.template [140ms]
+2026-01-15 00:03:43.278 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [55ms]
+2026-01-15 00:03:43.451 [info] > git status -z -uall [100ms]
+2026-01-15 00:03:43.456 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-01-15 00:03:57.370 [info] > git config --get commit.template [23ms]
+2026-01-15 00:03:57.465 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [29ms]
+2026-01-15 00:03:57.616 [info] > git status -z -uall [95ms]
+2026-01-15 00:03:57.623 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]

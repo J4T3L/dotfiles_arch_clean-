@@ -1,0 +1,127 @@
+# Common directory/file paths
+# Source: Web security testing patterns
+
+# Admin panels
+admin
+administrator
+admin.php
+admin/
+wp-admin
+adminpanel
+control
+controlpanel
+dashboard
+panel
+manage
+
+# API endpoints
+api
+api/v1
+api/v2
+graphql
+rest
+swagger
+docs/api
+
+# Authentication
+login
+signin
+signup
+register
+auth
+authenticate
+oauth
+sso
+
+# User related
+user
+users
+account
+accounts
+profile
+profiles
+settings
+
+# Common paths
+backup
+backups
+config
+configuration
+data
+database
+db
+dev
+development
+test
+testing
+staging
+prod
+production
+
+# Files & uploads
+files
+file
+upload
+uploads
+download
+downloads
+media
+assets
+static
+public
+private
+
+# Documentation
+docs
+documentation
+api-docs
+readme
+help
+support
+wiki
+
+# Common web dirs
+images
+img
+css
+js
+scripts
+fonts
+icons
+temp
+tmp
+cache
+
+# Application specific
+wp-content
+wp-includes
+plugins
+themes
+modules
+includes
+lib
+libs
+vendor
+node_modules
+
+# Config files
+.env
+config.php
+configuration.php
+settings.php
+.git
+.svn
+.htaccess
+web.config
+
+# Others
+search
+blog
+forum
+shop
+store
+cart
+checkout
+contact
+about
+

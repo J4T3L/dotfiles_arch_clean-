@@ -1,0 +1,394 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import * as cocoSsd from '@tensorflow-models/coco-ssd';
+import '@tensorflow/tfjs';
+import { motion } from 'framer-motion';
+
+interface Detection {
+    class: string;
+    score: number;
+    bbox: [number, number, number, number];
+}
+
+export default function ObjectDetector() {
+    const videoRef = useRef<HTMLVideoElement>(null);
+    const canvasRef = useRef<HTMLCanvasElement>(null);
+    const [model, setModel] = useState<cocoSsd.ObjectDetection | null>(null);
+    const [isDetecting, setIsDetecting] = useState(false);
+    const [detections, setDetections] = useState<Detection[]>([]);
+    const [fps, setFps] = useState(0);
+    const [error, setError] = useState<string>('');
+    const [loading, setLoading] = useState(true);
+    const animationFrameId = useRef<number>();
+    const lastFrameTime = useRef<number>(Date.now());
+    const frameCount = useRef<number>(0);
+
+    // Load COCO-SSD Model
+    useEffect(() => {
+        const loadModel = async () => {
+            try {
+                setLoading(true);
+                const loadedModel = await cocoSsd.load();
+                setModel(loadedModel);
+                setLoading(false);
+            } catch (err) {
+                setError('Gagal memuat model deteksi objek');
+                setLoading(false);
+                console.error(err);
+            }
+        };
+
+        loadModel();
+    }, []);
+
+    // Start Camera
+    const startCamera = async () => {
+        try {
+            const stream = await navigator.mediaDevices.getUserMedia({
+                video: {
+                    facingMode: 'environment',
+                    width: { ideal: 1280 },
+                    height: { ideal: 720 }
+                }
+            });
+
+            if (videoRef.current) {
+                videoRef.current.srcObject = stream;
+                videoRef.current.onloadedmetadata = () => {
+                    videoRef.current?.play();
+                    setIsDetecting(true);
+                };
+            }
+        } catch (err) {
+            setError('Gagal mengakses kamera. Pastikan izin kamera sudah diberikan.');
+            console.error(err);
+        }
+    };
+
+    // Stop Camera
+    const stopCamera = () => {
+        if (videoRef.current?.srcObject) {
+            const tracks = (videoRef.current.srcObject as MediaStream).getTracks();
+            tracks.forEach(track => track.stop());
+            videoRef.current.srcObject = null;
+        }
+        setIsDetecting(false);
+        setDetections([]);
+        if (animationFrameId.current) {
+            cancelAnimationFrame(animationFrameId.current);
+        }
+    };
+
+    // Draw Detection Boxes
+    const drawDetections = (predictions: Detection[]) => {
+        const canvas = canvasRef.current;
+        const video = videoRef.current;
+
+        if (!canvas || !video) return;
+
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        // Set canvas size to match video
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+
+        // Clear previous drawings
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Draw each detection
+        predictions.forEach((prediction) => {
+            const [x, y, width, height] = prediction.bbox;
+            const score = (prediction.score * 100).toFixed(1);
+
+            // Draw bounding box
+            ctx.strokeStyle = '#6366f1';
+            ctx.lineWidth = 3;
+            ctx.strokeRect(x, y, width, height);
+
+            // Draw label background
+            const label = `${prediction.class} ${score}%`;
+            ctx.font = 'bold 18px Inter';
+            const textWidth = ctx.measureText(label).width;
+            const textHeight = 24;
+
+            // Gradient background for label
+            const gradient = ctx.createLinearGradient(x, y - textHeight, x + textWidth + 16, y);
+            gradient.addColorStop(0, '#6366f1');
+            gradient.addColorStop(1, '#8b5cf6');
+
+            ctx.fillStyle = gradient;
+            ctx.fillRect(x, y - textHeight - 4, textWidth + 16, textHeight + 4);
+
+            // Draw label text
+            ctx.fillStyle = '#ffffff';
+            ctx.fillText(label, x + 8, y - 8);
+
+            // Draw corner accents
+            const cornerLength = 15;
+            ctx.strokeStyle = '#ec4899';
+            ctx.lineWidth = 4;
+
+            // Top-left corner
+            ctx.beginPath();
+            ctx.moveTo(x, y + cornerLength);
+            ctx.lineTo(x, y);
+            ctx.lineTo(x + cornerLength, y);
+            ctx.stroke();
+
+            // Top-right corner
+            ctx.beginPath();
+            ctx.moveTo(x + width - cornerLength, y);
+            ctx.lineTo(x + width, y);
+            ctx.lineTo(x + width, y + cornerLength);
+            ctx.stroke();
+
+            // Bottom-left corner
+            ctx.beginPath();
+            ctx.moveTo(x, y + height - cornerLength);
+            ctx.lineTo(x, y + height);
+            ctx.lineTo(x + cornerLength, y + height);
+            ctx.stroke();
+
+            // Bottom-right corner
+            ctx.beginPath();
+            ctx.moveTo(x + width - cornerLength, y + height);
+            ctx.lineTo(x + width, y + height);
+            ctx.lineTo(x + width, y + height - cornerLength);
+            ctx.stroke();
+        });
+    };
+
+    // Detection Loop
+    const detect = async () => {
+        if (!model || !videoRef.current || !isDetecting) return;
+
+        const predictions = await model.detect(videoRef.current);
+        setDetections(predictions as Detection[]);
+        drawDetections(predictions as Detection[]);
+
+        // Calculate FPS
+        frameCount.current++;
+        const currentTime = Date.now();
+        const elapsed = currentTime - lastFrameTime.current;
+
+        if (elapsed >= 1000) {
+            setFps(Math.round((frameCount.current * 1000) / elapsed));
+            frameCount.current = 0;
+            lastFrameTime.current = currentTime;
+        }
+
+        animationFrameId.current = requestAnimationFrame(detect);
+    };
+
+    // Start/Stop Detection
+    useEffect(() => {
+        if (isDetecting && model) {
+            detect();
+        }
+
+        return () => {
+            if (animationFrameId.current) {
+                cancelAnimationFrame(animationFrameId.current);
+            }
+        };
+    }, [isDetecting, model]);
+
+    return (
+        <div className="w-full max-w-7xl mx-auto px-4">
+            {/* Header */}
+            <motion.div
+                initial={{ opacity: 0, y: -20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-center mb-8"
+            >
+                <h1 className="heading-xl text-gradient mb-4">
+                    Object Detector AI
+                </h1>
+                <p className="text-xl" style={{ color: 'var(--color-text-secondary)' }}>
+                    Deteksi objek secara real-time menggunakan kamera Anda
+                </p>
+            </motion.div>
+
+            {/* Error Message */}
+            {error && (
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    className="card mb-6 border-red-500/50"
+                    style={{ backgroundColor: 'rgba(239, 68, 68, 0.1)' }}
+                >
+                    <p className="text-red-400 font-medium">⚠️ {error}</p>
+                </motion.div>
+            )}
+
+            {/* Loading State */}
+            {loading && (
+                <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    className="card-glass text-center py-12"
+                >
+                    <div className="animate-pulse mb-4">
+                        <div className="w-16 h-16 mx-auto rounded-full bg-gradient border-4 border-white/20"></div>
+                    </div>
+                    <p className="text-lg font-medium">Memuat model AI...</p>
+                    <p className="text-sm mt-2" style={{ color: 'var(--color-text-tertiary)' }}>
+                        Tunggu sebentar, ini mungkin memakan waktu beberapa detik
+                    </p>
+                </motion.div>
+            )}
+
+            {/* Camera View */}
+            {!loading && (
+                <div className="grid lg:grid-cols-3 gap-6">
+                    {/* Video Container */}
+                    <div className="lg:col-span-2">
+                        <motion.div
+                            initial={{ opacity: 0, scale: 0.95 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            className="relative rounded-2xl overflow-hidden glass glow-hover"
+                            style={{ aspectRatio: '16/9', backgroundColor: 'var(--color-bg-secondary)' }}
+                        >
+                            <video
+                                ref={videoRef}
+                                className="w-full h-full object-cover"
+                                playsInline
+                                muted
+                            />
+                            <canvas
+                                ref={canvasRef}
+                                className="absolute top-0 left-0 w-full h-full"
+                            />
+
+                            {/* FPS Counter */}
+                            {isDetecting && (
+                                <motion.div
+                                    initial={{ opacity: 0 }}
+                                    animate={{ opacity: 1 }}
+                                    className="absolute top-4 right-4 glass px-4 py-2 rounded-lg"
+                                >
+                                    <span className="text-sm font-bold text-gradient">{fps} FPS</span>
+                                </motion.div>
+                            )}
+
+                            {/* Status Indicator */}
+                            <div className="absolute top-4 left-4 flex items-center gap-2 glass px-4 py-2 rounded-lg">
+                                <div className={`w-2 h-2 rounded-full ${isDetecting ? 'bg-green-400 animate-pulse' : 'bg-gray-400'}`} />
+                                <span className="text-sm font-medium">
+                                    {isDetecting ? 'Mendeteksi...' : 'Tidak Aktif'}
+                                </span>
+                            </div>
+                        </motion.div>
+
+                        {/* Controls */}
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ delay: 0.2 }}
+                            className="mt-6 flex gap-4 justify-center"
+                        >
+                            {!isDetecting ? (
+                                <button
+                                    onClick={startCamera}
+                                    className="btn-primary glow-hover"
+                                    disabled={!model}
+                                >
+                                    🎥 Mulai Deteksi
+                                </button>
+                            ) : (
+                                <button
+                                    onClick={stopCamera}
+                                    className="btn-secondary"
+                                >
+                                    ⏹️ Stop Deteksi
+                                </button>
+                            )}
+                        </motion.div>
+                    </div>
+
+                    {/* Stats Panel */}
+                    <div className="lg:col-span-1">
+                        <motion.div
+                            initial={{ opacity: 0, x: 20 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            className="card-glass sticky top-4"
+                        >
+                            <h3 className="heading-sm mb-4">Objek Terdeteksi</h3>
+
+                            {detections.length === 0 ? (
+                                <p className="text-sm" style={{ color: 'var(--color-text-tertiary)' }}>
+                                    {isDetecting ? 'Mencari objek...' : 'Mulai deteksi untuk melihat hasil'}
+                                </p>
+                            ) : (
+                                <div className="space-y-3 max-h-96 overflow-y-auto">
+                                    {detections.map((detection, index) => (
+                                        <motion.div
+                                            key={index}
+                                            initial={{ opacity: 0, x: -10 }}
+                                            animate={{ opacity: 1, x: 0 }}
+                                            transition={{ delay: index * 0.05 }}
+                                            className="card p-3"
+                                        >
+                                            <div className="flex justify-between items-center">
+                                                <span className="font-semibold capitalize">
+                                                    {detection.class}
+                                                </span>
+                                                <span className="text-sm font-bold text-gradient">
+                                                    {(detection.score * 100).toFixed(1)}%
+                                                </span>
+                                            </div>
+                                            <div className="mt-2 w-full bg-gray-700 rounded-full h-1.5">
+                                                <div
+                                                    className="bg-gradient h-1.5 rounded-full transition-all duration-300"
+                                                    style={{ width: `${detection.score * 100}%` }}
+                                                />
+                                            </div>
+                                        </motion.div>
+                                    ))}
+                                </div>
+                            )}
+
+                            {/* Stats Summary */}
+                            <div className="mt-6 pt-4 border-t border-white/10">
+                                <div className="flex justify-between items-center mb-2">
+                                    <span className="text-sm" style={{ color: 'var(--color-text-tertiary)' }}>
+                                        Total Objek:
+                                    </span>
+                                    <span className="font-bold text-lg text-gradient">
+                                        {detections.length}
+                                    </span>
+                                </div>
+                                <div className="flex justify-between items-center">
+                                    <span className="text-sm" style={{ color: 'var(--color-text-tertiary)' }}>
+                                        FPS:
+                                    </span>
+                                    <span className="font-bold text-lg" style={{ color: 'var(--color-success)' }}>
+                                        {fps}
+                                    </span>
+                                </div>
+                            </div>
+                        </motion.div>
+
+                        {/* Info Card */}
+                        <motion.div
+                            initial={{ opacity: 0, x: 20 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{ delay: 0.1 }}
+                            className="card-glass mt-4"
+                        >
+                            <h4 className="font-semibold mb-2">ℹ️ Informasi</h4>
+                            <ul className="text-sm space-y-2" style={{ color: 'var(--color-text-tertiary)' }}>
+                                <li>✓ Dapat mendeteksi 90+ jenis objek</li>
+                                <li>✓ Real-time detection</li>
+                                <li>✓ Akurasi tinggi dengan COCO-SSD</li>
+                                <li>✓ Berjalan langsung di browser</li>
+                            </ul>
+                        </motion.div>
+                    </div>
+                </div>
+            )}
+        </div>
+    );
+}

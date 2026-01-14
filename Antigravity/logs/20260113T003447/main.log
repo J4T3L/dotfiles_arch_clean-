@@ -1,0 +1,13 @@
+2026-01-13 00:34:47.674 [info] Using Cloud Code URL: https://daily-cloudcode-pa.googleapis.com
+2026-01-13 00:34:47.674 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2026-01-13 00:34:47.674 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:46223
+2026-01-13 00:34:47.674 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9102/antigravity
+2026-01-13 00:34:47.774 [info] update#setState idle
+2026-01-13 00:34:49.019 [info] AntigravityAuthMainService initialized
+2026-01-13 00:35:07.713 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/superbia/Website/object-detector
+2026-01-13 00:35:07.717 [info] [AgentClientServer] Starting server
+2026-01-13 00:35:07.755 [info] [AgentClientServer] Read HTML file, length: 127
+2026-01-13 00:35:07.756 [info] [AgentClientServer] Cascade server started on http://localhost:9090
+2026-01-13 00:35:07.756 [info] [AgentClientServer] Cascade server started on port 9090
+2026-01-13 00:35:17.780 [info] update#setState checking for updates
+2026-01-13 00:35:18.040 [info] update#setState idle

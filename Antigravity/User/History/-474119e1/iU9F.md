@@ -1,0 +1,23 @@
+# Task: Membuat Tool Gabungan Reconnaissance dengan GUI React
+
+## Checklist
+- [x] Memahami kebutuhan dan workflow tool
+- [x] Membuat rencana implementasi web application
+- [x] Setup project struktur
+  - [x] Inisialisasi React frontend
+  - [x] Setup backend API (Python Flask)
+  - [x] Konfigurasi dependencies
+- [x] Implementasi Backend
+  - [x] API endpoints untuk subfinder, httpx, katana, ffuf
+  - [x] WebSocket untuk real-time updates
+  - [x] File management untuk hasil scan
+  - [x] Wordlist management untuk ffuf
+- [x] Implementasi Frontend
+  - [x] Design system dan UI components
+  - [x] Dashboard halaman utama
+  - [x] Input form untuk target domain
+  - [x] Real-time progress tracking
+  - [x] Results viewer dengan filtering
+  - [x] Export functionality
+- [ ] Testing dan verifikasi
+- [x] Dokumentasi penggunaan

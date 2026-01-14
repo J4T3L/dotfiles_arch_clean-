@@ -1,0 +1,21 @@
+2026-01-10 23:03:17.557 [info] Using Cloud Code URL: https://daily-cloudcode-pa.googleapis.com
+2026-01-10 23:03:17.557 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2026-01-10 23:03:17.557 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:41573
+2026-01-10 23:03:17.557 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2026-01-10 23:03:17.557 [info] update#setState idle
+2026-01-10 23:03:18.401 [info] AntigravityAuthMainService initialized
+2026-01-10 23:03:28.389 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/superbia/Website/object-detector
+2026-01-10 23:03:28.389 [info] [AgentClientServer] Starting server
+2026-01-10 23:03:28.423 [info] [AgentClientServer] Read HTML file, length: 127
+2026-01-10 23:03:28.428 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2026-01-10 23:03:28.429 [info] [AgentClientServer] Cascade server started on port 9092
+2026-01-10 23:03:47.550 [info] update#setState checking for updates
+2026-01-10 23:03:47.882 [info] update#setState idle
+2026-01-10 23:05:22.180 [warning] [perf] profiling STARTED f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:05:27.305 [warning] [perf] profiling DONE f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:05:42.712 [warning] [perf] profiling STARTED f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:05:47.808 [warning] [perf] profiling DONE f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:06:03.242 [warning] [perf] profiling STARTED f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:06:08.311 [warning] [perf] profiling DONE f4d6d2b4-3cc6-492d-a7a5-6ae0fb847b75
+2026-01-10 23:58:44.029 [info] Extension host with pid 11303 exited with code: 0, signal: unknown.
+2026-01-10 23:58:45.034 [error] Extension host with pid 11303 still exists, forcefully killing it...
